@@ -1,0 +1,14 @@
+import matplotlib.pyplot as plt
+l=["eating","dancing","singing","coding","exercising","studying"]
+v=[100,200,100,200,1000,100]
+plt.pie(v,labels=l,autopct="%1.1f%%",colors=["red","green","pink","yellow","orange","coral"])
+plt.title("example of donught pie chart")
+plt.legend()
+centre_circle=plt.Circle((0,0),0.70,fc='white')#0,0 circle angle,0.70 circle radius
+fig=plt.gcf()
+fig.gca().add_artist(centre_circle)#image ka axes liya phir usko centre-circle mein fit kiya
+
+plt.show()
+
+# plt.gcf mtlb get current figure 
+# plt.gca mtlb get current axes yaani active area ko dhundho

@@ -1,0 +1,9 @@
+import matplotlib.pyplot as plt
+pro=["A","B","C","D"]
+sales=[1000,2000,3000,1000]
+plt.bar(pro,sales,color="orange",label="sales of a company")
+plt.xlabel("product sales")
+plt.ylabel("sales calculated")
+plt.title("bar graph about sales comparison ")
+plt.legend()
+plt.show()

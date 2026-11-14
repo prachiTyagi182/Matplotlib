@@ -1,0 +1,15 @@
+import matplotlib.pyplot as plt
+region=["North","South","East","West"]
+income=[100,200,40,14]
+explode=[0.1,0,0,0]
+plt.pie(income,labels=region,explode=explode,shadow=True,startangle=140,autopct='%1.1f%%',colors=["red","green","orange","yellow"])
+plt.title("revenue income of different regions")
+plt.legend()
+plt.axis('equal')#kbhi kbhi aisa hota hai ki oval pie chart bn jata hai but iski help se humesha circle bnega
+plt.show()
+
+
+#explode ki kisi part ko highlight krna hai by usko bahar nikalr
+#shadow se shadow bnegi
+#startangle se angle milga ki kis angle se start krna hai
+
